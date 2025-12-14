@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة علوم الحاسب - خدماتنا</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #055A98 0%, #4AAEDD 50%, #A5E6F8 100%);
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: rgba(5, 90, 152, 0.95);
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: 600;
+            padding: 12px 25px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            background: rgba(74, 174, 237, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .nav-links a.active {
+            background: rgba(165, 230, 248, 0.3);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            animation: fadeIn 0.6s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .content-box {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(5, 90, 152, 0.3);
+            margin-bottom: 30px;
+        }
+
+        .content-box h1 {
+            color: #055A98;
+            font-size: 3em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #A5E6F8, #4AAEDD);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(74, 174, 237, 0.4);
+        }
+
+        .service-card h2 {
+            color: #055A98;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 1.2em;
+            color: #055A98;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .service-card ul {
+            list-style: none;
+            padding-right: 20px;
+        }
+
+        .service-card ul li {
+            font-size: 1.1em;
+            color: #055A98;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .service-card ul li:before {
+            content: "✓ ";
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        .platforms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .platform-card {
+            background: linear-gradient(135deg, #055A98, #4AAEDD);
+            border-radius: 15px;
+            padding: 30px;
+            color: white;
+            text-align: center;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+        }
+
+        .platform-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 35px rgba(74, 174, 237, 0.6);
+        }
+
+        .platform-card h3 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .platform-card p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px;
+            margin-top: 50px;
+            font-size: 1.1em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="about.html"><i class="fas fa-users"></i> من نحن</a></li>
+                <li><a href="services.html" class="active"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="content-box">
+            <h1><i class="fas fa-cogs"></i> خدماتنا</h1>
+
+            <div class="service-card">
+                <h2><i class="fas fa-graduation-cap"></i> 1️⃣ التعريف بتخصصات علوم الحاسب</h2>
+                <p>نقدم شروحات مبسطة لأهم مجالات علوم الحاسب، مثل:</p>
+                <ul>
+                    <li>الذكاء الاصطناعي</li>
+                    <li>الأمن السيبراني</li>
+                    <li>أمن المعلومات</li>
+                    <li>نظم المعلومات</li>
+                    <li>هندسة البرمجيات</li>
+                    <li>علم البيانات</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h2><i class="fas fa-link"></i> 2️⃣ ربط المستخدم بالجهات التعليمية</h2>
+                <p>نوفّر روابط مباشرة لجهات سعودية تقدم دورات ومعسكرات وتحديات تقنية، ومنها:</p>
+                
+                <div class="platforms-grid">
+                    <a href="https://tuwaiq.edu.sa" target="_blank" class="platform-card">
+                        <h3><i class="fas fa-university"></i> أكاديمية طويق</h3>
+                        <p>معسكرات تدريبية مكثفة في البرمجة والأمن السيبراني</p>
+                    </a>
+                    <a href="https://satr.codes" target="_blank" class="platform-card">
+                        <h3><i class="fas fa-code"></i> منصة سطر</h3>
+                        <p>دورات تفاعلية في البرمجة وعلوم الحاسب</p>
+                    </a>
+                    <a href="https://safcsp.org.sa" target="_blank" class="platform-card">
+                        <h3><i class="fas fa-shield-alt"></i> الاتحاد السعودي للأمن السيبراني</h3>
+                        <p>برامج تدريبية متقدمة وشهادات احترافية</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <h2><i class="fas fa-hands-helping"></i> 3️⃣ دعم الراغبين بالدخول للمجال</h2>
+                <p>نساعد المستخدم على اختيار المسار المناسب حسب اهتمامه ومستواه.</p>
+                <p style="margin-top: 15px;">✨ الخدمات مصممة لتكون عملية، سهلة الاستخدام، ومناسبة للمبتدئين.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p><i class="fas fa-heart"></i> بوابة علوم الحاسب © 2025 - جميع الحقوق محفوظة</p>
+    </footer>
+</body>
+</html>
